@@ -26,6 +26,7 @@ I use this space to publish independent research experiments, software utilities
 | [Constraint Optimization Lab](https://github.com/chethanvenkatesh01/constraint-optimization-lab) | 270 synthetic assignment instances; exact and heuristic methods, feasibility and optimality |
 | [Applied Intelligence Benchmarks](https://github.com/chethanvenkatesh01/applied-intelligence-benchmarks) | 180,000 statistical-model probability evaluations; robustness and calibration under shift |
 | [Reliable AI Systems](https://github.com/chethanvenkatesh01/reliable-ai-systems) | Actual subprocess crash-and-replay trials with explicit database invariants |
+| [Financial Document Intelligence](https://github.com/chethanvenkatesh01/financial-document-intelligence) | 42 source-traceable historical filing facts; 64 answered and abstained regression cases |
 | [Engineering Notes](https://github.com/chethanvenkatesh01/engineering-notes) | Technical writing on prediction, decisions, robustness and dependable systems |
 
 These are bounded independent experiments, not benchmarks of proprietary or customer systems.
