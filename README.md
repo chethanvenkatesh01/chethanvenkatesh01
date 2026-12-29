@@ -19,6 +19,14 @@ I am currently building **Auctorian**, with a long-term interest in intelligence
 
 I use this space to publish independent research experiments, software utilities and engineering notes. Public projects use public or synthetic inputs, specify reproducible methods and report limitations alongside results.
 
+| Selected work | Current evidence |
+| --- | --- |
+| [Decision Science Lab](https://github.com/chethanvenkatesh01/decision-science-lab) | Asymmetric loss and decision quality; two independent synthetic test scenarios |
+| [Forecasting Research Lab](https://github.com/chethanvenkatesh01/forecasting-research-lab) | Four baselines, 90 synthetic series, 37,440 rolling-origin point forecasts |
+| [Engineering Notes](https://github.com/chethanvenkatesh01/engineering-notes) | Technical writing on prediction, decisions and dependable systems |
+
+These are bounded independent experiments, not benchmarks of proprietary or customer systems.
+
 Commercial systems, customer information and proprietary research remain private.
 
 ## Approach
