@@ -22,7 +22,7 @@ I use this space to publish independent research experiments, software utilities
 | Selected work | Current evidence |
 | --- | --- |
 | [Decision Science Lab](https://github.com/chethanvenkatesh01/decision-science-lab) | Asymmetric loss and decision quality; two independent synthetic test scenarios |
-| [Forecasting Research Lab](https://github.com/chethanvenkatesh01/forecasting-research-lab) | Four baselines, 90 synthetic series, 37,440 rolling-origin point forecasts |
+| [Forecasting Research Lab](https://github.com/chethanvenkatesh01/forecasting-research-lab) | 37,440 synthetic forecasts; 10,800 historical Census retail forecasts across four horizons |
 | [Constraint Optimization Lab](https://github.com/chethanvenkatesh01/constraint-optimization-lab) | 270 synthetic assignment instances; exact and heuristic methods, feasibility and optimality |
 | [Applied Intelligence Benchmarks](https://github.com/chethanvenkatesh01/applied-intelligence-benchmarks) | 180,000 statistical-model probability evaluations; robustness and calibration under shift |
 | [Reliable AI Systems](https://github.com/chethanvenkatesh01/reliable-ai-systems) | Actual subprocess crash-and-replay trials with explicit database invariants |
